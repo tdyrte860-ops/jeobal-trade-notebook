@@ -10,6 +10,6 @@ for script in ("update_prices.py", "discord_prices.py"):
 data = json.loads((root / "prices.json").read_text(encoding="utf-8"))
 page = (root / "index.html").read_text(encoding="utf-8")
 start = page.index("window.JEOBAL_PRICES = ") + len("window.JEOBAL_PRICES = ")
-end = page.index(";</script>", start)
+end = page.index("</script>", start)
 payload = json.dumps(data, ensure_ascii=False).replace("<", "\\u003c")
-(root / "index.html").write_text(page[:start] + payload + page[end:], encoding="utf-8")
+(root / "index.html").write_text(page[:start] + payload + ";\n" + page[end:], encoding="utf-8")
