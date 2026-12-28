@@ -34,7 +34,7 @@ jobs:
       - name: Prepare page
         run: |
           mkdir _site
-          cp index.html _site/
+          cp index.html catalog.html _site/
       - uses: actions/upload-pages-artifact@v3
         with:
           path: _site
