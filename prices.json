@@ -1,0 +1,1546 @@
+{
+  "source": "https://funsoft.co.kr/rpg/",
+  "fetchedAt": "2026-12-28T06:25:20.440873+00:00",
+  "items": [
+    {
+      "name": "칙칙박사 스킨",
+      "priceText": "1개당 2000~4000강방",
+      "low": 2000.0,
+      "high": 4000.0,
+      "value": 3000.0,
+      "openEnded": false,
+      "popularity": 5,
+      "note": "12/13 갱신운영자 확인 12/13"
+    },
+    {
+      "name": "1주년 스킨",
+      "priceText": "1개당 3000강방+",
+      "low": 3000.0,
+      "high": 3000.0,
+      "value": 3000.0,
+      "openEnded": true,
+      "popularity": 5,
+      "note": "12/13 갱신운영자 확인 12/13"
+    },
+    {
+      "name": "골렘 스킨",
+      "priceText": "1개당 40000~50000강방",
+      "low": 40000.0,
+      "high": 50000.0,
+      "value": 45000.0,
+      "openEnded": false,
+      "popularity": 5,
+      "note": "12/13 갱신운영자 확인 12/13"
+    },
+    {
+      "name": "청새치 스킨",
+      "priceText": "1개당 30000강방+",
+      "low": 30000.0,
+      "high": 30000.0,
+      "value": 30000.0,
+      "openEnded": true,
+      "popularity": 5,
+      "note": "12/22 갱신사용자 수정 12/22"
+    },
+    {
+      "name": "홍설의 양낫",
+      "priceText": "1개당 50000강방",
+      "low": 50000.0,
+      "high": 50000.0,
+      "value": 50000.0,
+      "openEnded": false,
+      "popularity": 1,
+      "note": "12/27 갱신 · 시간이 지날수록 가치가 오를 수 있음사용자 수정 12/27"
+    },
+    {
+      "name": "산타의 엔젤로니",
+      "priceText": "1개당 500~2000강방",
+      "low": 500.0,
+      "high": 2000.0,
+      "value": 1250.0,
+      "openEnded": false,
+      "popularity": 1,
+      "note": "12/26 갱신 · 크리스마스 한정 스킨사용자 수정 12/26"
+    },
+    {
+      "name": "프론",
+      "priceText": "1개당 120강방",
+      "low": 120.0,
+      "high": 120.0,
+      "value": 120.0,
+      "openEnded": false,
+      "popularity": 9,
+      "note": "9/26 기준 (미갱신) ▲9%운영자 확인 9/26"
+    },
+    {
+      "name": "용화도",
+      "priceText": "1개당 150강방",
+      "low": 150.0,
+      "high": 150.0,
+      "value": 150.0,
+      "openEnded": false,
+      "popularity": 9,
+      "note": "9/26 기준 (미갱신) ▼6%운영자 확인 9/26"
+    },
+    {
+      "name": "벚꽃도",
+      "priceText": "1개당 40강방",
+      "low": 40.0,
+      "high": 40.0,
+      "value": 40.0,
+      "openEnded": false,
+      "popularity": 8,
+      "note": "9/26 기준 (미갱신)운영자 확인 9/26"
+    },
+    {
+      "name": "급사의 파훼",
+      "priceText": "1개당 30강방",
+      "low": 30.0,
+      "high": 30.0,
+      "value": 30.0,
+      "openEnded": false,
+      "popularity": 7,
+      "note": "9/26 기준 (미갱신)운영자 확인 9/26"
+    },
+    {
+      "name": "천멸추",
+      "priceText": "1개당 15강방",
+      "low": 15.0,
+      "high": 15.0,
+      "value": 15.0,
+      "openEnded": false,
+      "popularity": 7,
+      "note": "9/26 기준 (미갱신)운영자 확인 9/26"
+    },
+    {
+      "name": "저주혈검",
+      "priceText": "1개당 7강방",
+      "low": 7.0,
+      "high": 7.0,
+      "value": 7.0,
+      "openEnded": false,
+      "popularity": 6,
+      "note": "11/4 기준 (미갱신)사용자 수정 11/4"
+    },
+    {
+      "name": "겨울성의 재보",
+      "priceText": "1개당 7강방",
+      "low": 7.0,
+      "high": 7.0,
+      "value": 7.0,
+      "openEnded": false,
+      "popularity": 6,
+      "note": "11/4 기준 (미갱신)사용자 수정 11/4"
+    },
+    {
+      "name": "얼음창",
+      "priceText": "1개당 500~1000강방",
+      "low": 500.0,
+      "high": 1000.0,
+      "value": 750.0,
+      "openEnded": false,
+      "popularity": 5,
+      "note": "12/13 갱신운영자 확인 12/13"
+    },
+    {
+      "name": "부서진 빙하",
+      "priceText": "1개당 500~1000강방",
+      "low": 500.0,
+      "high": 1000.0,
+      "value": 750.0,
+      "openEnded": false,
+      "popularity": 5,
+      "note": "12/13 갱신운영자 확인 12/13"
+    },
+    {
+      "name": "혹한의 대검",
+      "priceText": "1개당 500~1000강방",
+      "low": 500.0,
+      "high": 1000.0,
+      "value": 750.0,
+      "openEnded": false,
+      "popularity": 5,
+      "note": "12/13 갱신운영자 확인 12/13"
+    },
+    {
+      "name": "망각의 집행자",
+      "priceText": "1개당 20000~230000강방",
+      "low": 20000.0,
+      "high": 230000.0,
+      "value": 125000.0,
+      "openEnded": false,
+      "popularity": 5,
+      "note": "12/18 갱신 · 키트·노강 · 94품48강 41.5~43만 · 98품51강 즉85만사용자 수정 12/18"
+    },
+    {
+      "name": "선혈도",
+      "priceText": "1개당 2~3강방",
+      "low": 2.0,
+      "high": 3.0,
+      "value": 2.5,
+      "openEnded": false,
+      "popularity": 1,
+      "note": "12/15 갱신사용자 수정 12/15"
+    },
+    {
+      "name": "심연의 끝",
+      "priceText": "1개당 40000강방",
+      "low": 40000.0,
+      "high": 40000.0,
+      "value": 40000.0,
+      "openEnded": false,
+      "popularity": 1,
+      "note": "12/25 갱신사용자 수정 12/25"
+    },
+    {
+      "name": "낙화참",
+      "priceText": "1개당 150강방",
+      "low": 150.0,
+      "high": 150.0,
+      "value": 150.0,
+      "openEnded": false,
+      "popularity": 9,
+      "note": "12/25 갱신사용자 수정 12/25"
+    },
+    {
+      "name": "회전참수",
+      "priceText": "1개당 10~50강방",
+      "low": 10.0,
+      "high": 50.0,
+      "value": 30.0,
+      "openEnded": false,
+      "popularity": 7,
+      "note": "12/13 갱신 · 흡풍월참 각성 전운영자 확인 12/13"
+    },
+    {
+      "name": "검기",
+      "priceText": "1개당 10~50강방",
+      "low": 10.0,
+      "high": 50.0,
+      "value": 30.0,
+      "openEnded": false,
+      "popularity": 7,
+      "note": "12/13 갱신 · 마나 1000운영자 확인 12/13"
+    },
+    {
+      "name": "알없스",
+      "priceText": "1개당 5강방",
+      "low": 5.0,
+      "high": 5.0,
+      "value": 5.0,
+      "openEnded": false,
+      "popularity": 6,
+      "note": "9/26 기준 (미갱신)운영자 확인 9/26"
+    },
+    {
+      "name": "아이스픽",
+      "priceText": "1개당 3강방",
+      "low": 3.0,
+      "high": 3.0,
+      "value": 3.0,
+      "openEnded": false,
+      "popularity": 6,
+      "note": "9/26 기준 (미갱신) · 법사 계열운영자 확인 9/26"
+    },
+    {
+      "name": "일점집중",
+      "priceText": "1개당 1강방",
+      "low": 1.0,
+      "high": 1.0,
+      "value": 1.0,
+      "openEnded": false,
+      "popularity": 5,
+      "note": "12/15 갱신사용자 수정 12/15"
+    },
+    {
+      "name": "일섬",
+      "priceText": "1개당 1강방",
+      "low": 1.0,
+      "high": 1.0,
+      "value": 1.0,
+      "openEnded": false,
+      "popularity": 5,
+      "note": "9/26 기준 (미갱신)운영자 확인 9/26"
+    },
+    {
+      "name": "선혈슬래시",
+      "priceText": "1개당 5강방",
+      "low": 5.0,
+      "high": 5.0,
+      "value": 5.0,
+      "openEnded": false,
+      "popularity": 5,
+      "note": "12/15 갱신사용자 수정 12/15"
+    },
+    {
+      "name": "황금 망각의 스프",
+      "priceText": "1개당 600~800강방",
+      "low": 600.0,
+      "high": 800.0,
+      "value": 700.0,
+      "openEnded": false,
+      "popularity": 8,
+      "note": "12/19 갱신 · 무제한으로 쓸수있다사용자 수정 12/19"
+    },
+    {
+      "name": "멍멍이와 토리",
+      "priceText": "1개당 120강방",
+      "low": 120.0,
+      "high": 120.0,
+      "value": 120.0,
+      "openEnded": false,
+      "popularity": 1,
+      "note": "11/28 갱신 · 체력 100% 확정회복으로 넘나 귀여움사용자 수정 11/28"
+    },
+    {
+      "name": "마결",
+      "priceText": "1개당 100~200강방",
+      "low": 100.0,
+      "high": 200.0,
+      "value": 150.0,
+      "openEnded": false,
+      "popularity": 5,
+      "note": "12/13 갱신운영자 확인 12/13"
+    },
+    {
+      "name": "발걸음",
+      "priceText": "1개당 200~300강방",
+      "low": 200.0,
+      "high": 300.0,
+      "value": 250.0,
+      "openEnded": false,
+      "popularity": 5,
+      "note": "12/13 갱신운영자 확인 12/13"
+    },
+    {
+      "name": "공간찢기",
+      "priceText": "1개당 1000~1300강방",
+      "low": 1000.0,
+      "high": 1300.0,
+      "value": 1150.0,
+      "openEnded": false,
+      "popularity": 5,
+      "note": "12/13 갱신운영자 확인 12/13"
+    },
+    {
+      "name": "사예",
+      "priceText": "1개당 1000~2000강방",
+      "low": 1000.0,
+      "high": 2000.0,
+      "value": 1500.0,
+      "openEnded": false,
+      "popularity": 5,
+      "note": "12/13 갱신운영자 확인 12/13"
+    },
+    {
+      "name": "할퀴기",
+      "priceText": "1개당 2000~2600강방",
+      "low": 2000.0,
+      "high": 2600.0,
+      "value": 2300.0,
+      "openEnded": false,
+      "popularity": 5,
+      "note": "12/13 갱신운영자 확인 12/13"
+    },
+    {
+      "name": "뇌창",
+      "priceText": "1개당 120000~150000강방",
+      "low": 120000.0,
+      "high": 150000.0,
+      "value": 135000.0,
+      "openEnded": false,
+      "popularity": 5,
+      "note": "12/13 갱신운영자 확인 12/13"
+    },
+    {
+      "name": "처형",
+      "priceText": "1개당 500~600강방",
+      "low": 500.0,
+      "high": 600.0,
+      "value": 550.0,
+      "openEnded": false,
+      "popularity": 5,
+      "note": "12/13 갱신운영자 확인 12/13"
+    },
+    {
+      "name": "파결",
+      "priceText": "1개당 500~600강방",
+      "low": 500.0,
+      "high": 600.0,
+      "value": 550.0,
+      "openEnded": false,
+      "popularity": 5,
+      "note": "12/13 갱신운영자 확인 12/13"
+    },
+    {
+      "name": "기자",
+      "priceText": "1개당 1000~2000강방",
+      "low": 1000.0,
+      "high": 2000.0,
+      "value": 1500.0,
+      "openEnded": false,
+      "popularity": 5,
+      "note": "12/13 갱신운영자 확인 12/13"
+    },
+    {
+      "name": "급류",
+      "priceText": "1개당 2000~3000강방",
+      "low": 2000.0,
+      "high": 3000.0,
+      "value": 2500.0,
+      "openEnded": false,
+      "popularity": 10,
+      "note": "12/19 갱신 · 각성:천수창,피어라이즈사용자 수정 12/19"
+    },
+    {
+      "name": "회월핵",
+      "priceText": "1개당 3000~3500강방",
+      "low": 3000.0,
+      "high": 3500.0,
+      "value": 3250.0,
+      "openEnded": false,
+      "popularity": 10,
+      "note": "12/25 갱신 · 회전참수 진화인 흡풍월참을 진화시킬수있다 전리품 판매에서 100m에 팔수있다사용자 수정 12/25"
+    },
+    {
+      "name": "포쇄결박",
+      "priceText": "1개당 100~200강방",
+      "low": 100.0,
+      "high": 200.0,
+      "value": 150.0,
+      "openEnded": false,
+      "popularity": 9,
+      "note": "10/2 기준 (미갱신)사용자 수정 10/2"
+    },
+    {
+      "name": "낙뢰",
+      "priceText": "1개당 300~500강방",
+      "low": 300.0,
+      "high": 500.0,
+      "value": 400.0,
+      "openEnded": false,
+      "popularity": 8,
+      "note": "12/13 갱신 · 월보를 잡으면 얻을 수 있는 스킬운영자 확인 12/13"
+    },
+    {
+      "name": "용력석",
+      "priceText": "1개당 70~80강방",
+      "low": 70.0,
+      "high": 80.0,
+      "value": 75.0,
+      "openEnded": false,
+      "popularity": 9,
+      "note": "12/26 갱신 · 용력석 드랍탬사용자 수정 12/26"
+    },
+    {
+      "name": "오웬의 집합체",
+      "priceText": "1개당 350~400강방",
+      "low": 350.0,
+      "high": 400.0,
+      "value": 375.0,
+      "openEnded": false,
+      "popularity": 8,
+      "note": "12/13 갱신운영자 확인 12/13"
+    },
+    {
+      "name": "심연의 정수",
+      "priceText": "1개당 500~600강방",
+      "low": 500.0,
+      "high": 600.0,
+      "value": 550.0,
+      "openEnded": false,
+      "popularity": 9,
+      "note": "12/13 갱신 · 아틀 드랍운영자 확인 12/13"
+    },
+    {
+      "name": "혹한의 결정",
+      "priceText": "1개당 900강방",
+      "low": 900.0,
+      "high": 900.0,
+      "value": 900.0,
+      "openEnded": false,
+      "popularity": 8,
+      "note": "12/13 갱신운영자 확인 12/13"
+    },
+    {
+      "name": "충격파",
+      "priceText": "1개당 75강방",
+      "low": 75.0,
+      "high": 75.0,
+      "value": 75.0,
+      "openEnded": false,
+      "popularity": 8,
+      "note": "12/13 갱신운영자 확인 12/13"
+    },
+    {
+      "name": "심홍의 정수",
+      "priceText": "1개당 50~100강방",
+      "low": 50.0,
+      "high": 100.0,
+      "value": 75.0,
+      "openEnded": false,
+      "popularity": 9,
+      "note": "12/13 갱신 · 화신 레이드운영자 확인 12/13"
+    },
+    {
+      "name": "여왕의 빙핵",
+      "priceText": "1개당 900강방",
+      "low": 900.0,
+      "high": 900.0,
+      "value": 900.0,
+      "openEnded": false,
+      "popularity": 8,
+      "note": "12/13 갱신 · 시아 드랍운영자 확인 12/13"
+    },
+    {
+      "name": "한철",
+      "priceText": "1개당 180~200강방",
+      "low": 180.0,
+      "high": 200.0,
+      "value": 190.0,
+      "openEnded": false,
+      "popularity": 7,
+      "note": "12/13 갱신 · 핏빛 드랍운영자 확인 12/13"
+    },
+    {
+      "name": "브라키온 집게",
+      "priceText": "1개당 180~250강방",
+      "low": 180.0,
+      "high": 250.0,
+      "value": 215.0,
+      "openEnded": false,
+      "popularity": 7,
+      "note": "12/13 갱신 · 1000% · 아틀 드랍운영자 확인 12/13"
+    },
+    {
+      "name": "마력 핵",
+      "priceText": "1개당 90강방",
+      "low": 90.0,
+      "high": 90.0,
+      "value": 90.0,
+      "openEnded": false,
+      "popularity": 8,
+      "note": "12/13 갱신 · 시아 드랍운영자 확인 12/13"
+    },
+    {
+      "name": "심연 융합체",
+      "priceText": "1개당 200~220강방",
+      "low": 200.0,
+      "high": 220.0,
+      "value": 210.0,
+      "openEnded": false,
+      "popularity": 7,
+      "note": "12/13 갱신 · 아틀 드랍운영자 확인 12/13"
+    },
+    {
+      "name": "영원의 서리결정",
+      "priceText": "1개당 900강방",
+      "low": 900.0,
+      "high": 900.0,
+      "value": 900.0,
+      "openEnded": false,
+      "popularity": 7,
+      "note": "12/13 갱신 · 시아 드랍운영자 확인 12/13"
+    },
+    {
+      "name": "황혼의 파편",
+      "priceText": "1개당 50~100강방",
+      "low": 50.0,
+      "high": 100.0,
+      "value": 75.0,
+      "openEnded": false,
+      "popularity": 7,
+      "note": "12/13 갱신 · 화신 레이드운영자 확인 12/13"
+    },
+    {
+      "name": "오래된 저주 껍데기",
+      "priceText": "1개당 200~220강방",
+      "low": 200.0,
+      "high": 220.0,
+      "value": 210.0,
+      "openEnded": false,
+      "popularity": 8,
+      "note": "12/13 갱신운영자 확인 12/13"
+    },
+    {
+      "name": "저주핵",
+      "priceText": "1개당 30강방",
+      "low": 30.0,
+      "high": 30.0,
+      "value": 30.0,
+      "openEnded": false,
+      "popularity": 7,
+      "note": "12/13 갱신 · 크람푸스운영자 확인 12/13"
+    },
+    {
+      "name": "저주받은 껍질",
+      "priceText": "1개당 150~200강방",
+      "low": 150.0,
+      "high": 200.0,
+      "value": 175.0,
+      "openEnded": false,
+      "popularity": 6,
+      "note": "12/20 갱신 · 크람푸스사용자 수정 12/20"
+    },
+    {
+      "name": "1M 코인",
+      "priceText": "1개당 30~34강방",
+      "low": 30.0,
+      "high": 34.0,
+      "value": 32.0,
+      "openEnded": false,
+      "popularity": 8,
+      "note": "12/13 갱신 · 요즘 시세 왜이럼;;운영자 확인 12/13"
+    },
+    {
+      "name": "잿빛 심장석",
+      "priceText": "1개당 30~50강방",
+      "low": 30.0,
+      "high": 50.0,
+      "value": 40.0,
+      "openEnded": false,
+      "popularity": 7,
+      "note": "12/13 갱신 · 화신 레이드운영자 확인 12/13"
+    },
+    {
+      "name": "마그마코어",
+      "priceText": "1개당 1강방",
+      "low": 1.0,
+      "high": 1.0,
+      "value": 1.0,
+      "openEnded": false,
+      "popularity": 6,
+      "note": "9/26 기준 (미갱신) · 용암 지대운영자 확인 9/26"
+    },
+    {
+      "name": "골렘코어",
+      "priceText": "2개당 1강방",
+      "low": 0.5,
+      "high": 0.5,
+      "value": 0.5,
+      "openEnded": false,
+      "popularity": 5,
+      "note": "9/26 기준 (미갱신)운영자 확인 9/26"
+    },
+    {
+      "name": "데저트코어",
+      "priceText": "4개당 1강방",
+      "low": 0.25,
+      "high": 0.25,
+      "value": 0.25,
+      "openEnded": false,
+      "popularity": 5,
+      "note": "9/26 기준 (미갱신)운영자 확인 9/26"
+    },
+    {
+      "name": "붉은 갑각",
+      "priceText": "1개당 1~1.3강방",
+      "low": 1.0,
+      "high": 1.3,
+      "value": 1.15,
+      "openEnded": false,
+      "popularity": 4,
+      "note": "12/13 갱신 · 아틀란티스운영자 확인 12/13"
+    },
+    {
+      "name": "분홍 껍질",
+      "priceText": "1~2개당 1강방",
+      "low": 1.0,
+      "high": 1.0,
+      "value": 1.0,
+      "openEnded": false,
+      "popularity": 4,
+      "note": "12/13 갱신운영자 확인 12/13"
+    },
+    {
+      "name": "파랑 껍질",
+      "priceText": "1~2개당 1강방",
+      "low": 1.0,
+      "high": 1.0,
+      "value": 1.0,
+      "openEnded": false,
+      "popularity": 4,
+      "note": "12/13 갱신운영자 확인 12/13"
+    },
+    {
+      "name": "공간 티끌",
+      "priceText": "3~4.5개당 1강방",
+      "low": 0.3333333333333333,
+      "high": 0.3333333333333333,
+      "value": 0.3333333333333333,
+      "openEnded": false,
+      "popularity": 4,
+      "note": "12/13 갱신운영자 확인 12/13"
+    },
+    {
+      "name": "심연 티끌",
+      "priceText": "1~2개당 1강방",
+      "low": 1.0,
+      "high": 1.0,
+      "value": 1.0,
+      "openEnded": false,
+      "popularity": 4,
+      "note": "12/13 갱신운영자 확인 12/13"
+    },
+    {
+      "name": "1관문 열쇠",
+      "priceText": "1개당 1~5강방",
+      "low": 1.0,
+      "high": 5.0,
+      "value": 3.0,
+      "openEnded": false,
+      "popularity": 5,
+      "note": "12/13 갱신운영자 확인 12/13"
+    },
+    {
+      "name": "2관문 열쇠",
+      "priceText": "1개당 1~5강방",
+      "low": 1.0,
+      "high": 5.0,
+      "value": 3.0,
+      "openEnded": false,
+      "popularity": 5,
+      "note": "12/13 갱신운영자 확인 12/13"
+    },
+    {
+      "name": "3관문 열쇠",
+      "priceText": "1개당 1~5강방",
+      "low": 1.0,
+      "high": 5.0,
+      "value": 3.0,
+      "openEnded": false,
+      "popularity": 6,
+      "note": "12/13 갱신운영자 확인 12/13"
+    },
+    {
+      "name": "파라다이스 수장의 인정",
+      "priceText": "1개당 3강방",
+      "low": 3.0,
+      "high": 3.0,
+      "value": 3.0,
+      "openEnded": false,
+      "popularity": 1,
+      "note": "11/7 기준 (미갱신) · 없음사용자 수정 11/7"
+    },
+    {
+      "name": "에테르",
+      "priceText": "1개당 40~50강방",
+      "low": 40.0,
+      "high": 50.0,
+      "value": 45.0,
+      "openEnded": false,
+      "popularity": 8,
+      "note": "12/13 갱신 · 코어 재료운영자 확인 12/13"
+    },
+    {
+      "name": "태초의 암석",
+      "priceText": "1개당 15~20강방",
+      "low": 15.0,
+      "high": 20.0,
+      "value": 17.5,
+      "openEnded": false,
+      "popularity": 7,
+      "note": "8/8 기준 (미갱신)운영자 확인 8/8"
+    },
+    {
+      "name": "태전/태광/태빛",
+      "priceText": "1개당 1~7강방",
+      "low": 1.0,
+      "high": 7.0,
+      "value": 4.0,
+      "openEnded": false,
+      "popularity": 6,
+      "note": "10/3 기준 (미갱신) · 태초의 전기/광/빛사용자 수정 10/3"
+    },
+    {
+      "name": "빙활",
+      "priceText": "1개당 70강방",
+      "low": 70.0,
+      "high": 70.0,
+      "value": 70.0,
+      "openEnded": false,
+      "popularity": 7,
+      "note": "12/13 갱신운영자 확인 12/13"
+    },
+    {
+      "name": "찬조껌",
+      "priceText": "1개당 3~4강방",
+      "low": 3.0,
+      "high": 4.0,
+      "value": 3.5,
+      "openEnded": false,
+      "popularity": 5,
+      "note": "12/13 갱신운영자 확인 12/13"
+    },
+    {
+      "name": "프로스티 정수",
+      "priceText": "1개당 5강방",
+      "low": 5.0,
+      "high": 5.0,
+      "value": 5.0,
+      "openEnded": false,
+      "popularity": 7,
+      "note": "12/23 갱신 · 없다사용자 수정 12/23"
+    },
+    {
+      "name": "청화",
+      "priceText": "1개당 2~3강방",
+      "low": 2.0,
+      "high": 3.0,
+      "value": 2.5,
+      "openEnded": false,
+      "popularity": 5,
+      "note": "12/13 갱신운영자 확인 12/13"
+    },
+    {
+      "name": "조화석",
+      "priceText": "20~25개당 1강방",
+      "low": 0.05,
+      "high": 0.05,
+      "value": 0.05,
+      "openEnded": false,
+      "popularity": 7,
+      "note": "12/15 갱신사용자 수정 12/15"
+    },
+    {
+      "name": "저주",
+      "priceText": "10개당 1강방",
+      "low": 0.1,
+      "high": 0.1,
+      "value": 0.1,
+      "openEnded": false,
+      "popularity": 7,
+      "note": "12/13 갱신운영자 확인 12/13"
+    },
+    {
+      "name": "마력정수",
+      "priceText": "1.5~2개당 1강방",
+      "low": 0.6666666666666666,
+      "high": 0.6666666666666666,
+      "value": 0.6666666666666666,
+      "openEnded": false,
+      "popularity": 8,
+      "note": "12/13 갱신운영자 확인 12/13"
+    },
+    {
+      "name": "눈송이",
+      "priceText": "4개당 1강방",
+      "low": 0.25,
+      "high": 0.25,
+      "value": 0.25,
+      "openEnded": false,
+      "popularity": 5,
+      "note": "9/26 기준 (미갱신)운영자 확인 9/26"
+    },
+    {
+      "name": "바닷물",
+      "priceText": "1개당 11~13강방",
+      "low": 11.0,
+      "high": 13.0,
+      "value": 12.0,
+      "openEnded": false,
+      "popularity": 4,
+      "note": "12/22 갱신사용자 수정 12/22"
+    },
+    {
+      "name": "고블린코어",
+      "priceText": "10개당 1강방",
+      "low": 0.1,
+      "high": 0.1,
+      "value": 0.1,
+      "openEnded": false,
+      "popularity": 4,
+      "note": "9/26 기준 (미갱신)운영자 확인 9/26"
+    },
+    {
+      "name": "알없종",
+      "priceText": "10개당 1강방",
+      "low": 0.1,
+      "high": 0.1,
+      "value": 0.1,
+      "openEnded": false,
+      "popularity": 5,
+      "note": "9/26 기준 (미갱신) · 알수없는 종이운영자 확인 9/26"
+    },
+    {
+      "name": "다이아",
+      "priceText": "12개당 1강방",
+      "low": 0.08333333333333333,
+      "high": 0.08333333333333333,
+      "value": 0.08333333333333333,
+      "openEnded": false,
+      "popularity": 6,
+      "note": "9/26 기준 (미갱신)운영자 확인 9/26"
+    },
+    {
+      "name": "늑대이빨",
+      "priceText": "3~4개당 1강방",
+      "low": 0.3333333333333333,
+      "high": 0.3333333333333333,
+      "value": 0.3333333333333333,
+      "openEnded": false,
+      "popularity": 4,
+      "note": "12/13 갱신운영자 확인 12/13"
+    },
+    {
+      "name": "털가죽",
+      "priceText": "9~10개당 1강방",
+      "low": 0.1111111111111111,
+      "high": 0.1111111111111111,
+      "value": 0.1111111111111111,
+      "openEnded": false,
+      "popularity": 4,
+      "note": "12/13 갱신운영자 확인 12/13"
+    },
+    {
+      "name": "벚꽃",
+      "priceText": "20~30개당 1강방",
+      "low": 0.05,
+      "high": 0.05,
+      "value": 0.05,
+      "openEnded": false,
+      "popularity": 6,
+      "note": "12/13 갱신운영자 확인 12/13"
+    },
+    {
+      "name": "마나석",
+      "priceText": "40~50개당 1강방",
+      "low": 0.025,
+      "high": 0.025,
+      "value": 0.025,
+      "openEnded": false,
+      "popularity": 7,
+      "note": "12/13 갱신운영자 확인 12/13"
+    },
+    {
+      "name": "가죽",
+      "priceText": "100개당 1강방",
+      "low": 0.01,
+      "high": 0.01,
+      "value": 0.01,
+      "openEnded": false,
+      "popularity": 4,
+      "note": "9/26 기준 (미갱신)운영자 확인 9/26"
+    },
+    {
+      "name": "천",
+      "priceText": "500개당 1강방",
+      "low": 0.002,
+      "high": 0.002,
+      "value": 0.002,
+      "openEnded": false,
+      "popularity": 3,
+      "note": "9/26 기준 (미갱신)운영자 확인 9/26"
+    },
+    {
+      "name": "금",
+      "priceText": "1000개당 1강방",
+      "low": 0.001,
+      "high": 0.001,
+      "value": 0.001,
+      "openEnded": false,
+      "popularity": 3,
+      "note": "9/26 기준 (미갱신)운영자 확인 9/26"
+    },
+    {
+      "name": "철",
+      "priceText": "6000개당 1강방",
+      "low": 0.00016666666666666666,
+      "high": 0.00016666666666666666,
+      "value": 0.00016666666666666666,
+      "openEnded": false,
+      "popularity": 3,
+      "note": "9/26 기준 (미갱신)운영자 확인 9/26"
+    },
+    {
+      "name": "돌",
+      "priceText": "12000개당 1강방",
+      "low": 8.333333333333333e-05,
+      "high": 8.333333333333333e-05,
+      "value": 8.333333333333333e-05,
+      "openEnded": false,
+      "popularity": 3,
+      "note": "9/26 기준 (미갱신)운영자 확인 9/26"
+    },
+    {
+      "name": "망각석",
+      "priceText": "1개당 1.3~1.8강방",
+      "low": 1.3,
+      "high": 1.8,
+      "value": 1.55,
+      "openEnded": false,
+      "popularity": 1,
+      "note": "12/13 갱신운영자 확인 12/13"
+    },
+    {
+      "name": "천신조",
+      "priceText": "1개당 700~900강방",
+      "low": 700.0,
+      "high": 900.0,
+      "value": 800.0,
+      "openEnded": false,
+      "popularity": 1,
+      "note": "12/13 갱신운영자 확인 12/13"
+    },
+    {
+      "name": "용린 파편",
+      "priceText": "15개당 1강방",
+      "low": 0.06666666666666667,
+      "high": 0.06666666666666667,
+      "value": 0.06666666666666667,
+      "openEnded": false,
+      "popularity": 1,
+      "note": "12/12 갱신사용자 수정 12/12"
+    },
+    {
+      "name": "빙하",
+      "priceText": "1개당 3.3~4.1강방",
+      "low": 3.3,
+      "high": 4.1,
+      "value": 3.6999999999999997,
+      "openEnded": false,
+      "popularity": 5,
+      "note": "12/13 갱신운영자 확인 12/13"
+    },
+    {
+      "name": "정련된 망각석",
+      "priceText": "1개당 4강방",
+      "low": 4.0,
+      "high": 4.0,
+      "value": 4.0,
+      "openEnded": false,
+      "popularity": 5,
+      "note": "12/13 갱신운영자 확인 12/13"
+    },
+    {
+      "name": "망손",
+      "priceText": "1개당 2800~3500강방",
+      "low": 2800.0,
+      "high": 3500.0,
+      "value": 3150.0,
+      "openEnded": false,
+      "popularity": 5,
+      "note": "12/13 갱신운영자 확인 12/13"
+    },
+    {
+      "name": "망정",
+      "priceText": "1개당 350~400강방",
+      "low": 350.0,
+      "high": 400.0,
+      "value": 375.0,
+      "openEnded": false,
+      "popularity": 5,
+      "note": "12/13 갱신운영자 확인 12/13"
+    },
+    {
+      "name": "기억의 파편",
+      "priceText": "1개당 5000~6000강방",
+      "low": 5000.0,
+      "high": 6000.0,
+      "value": 5500.0,
+      "openEnded": false,
+      "popularity": 5,
+      "note": "12/13 갱신운영자 확인 12/13"
+    },
+    {
+      "name": "용정",
+      "priceText": "1개당 800~1000강방",
+      "low": 800.0,
+      "high": 1000.0,
+      "value": 900.0,
+      "openEnded": false,
+      "popularity": 5,
+      "note": "12/13 갱신 · 용력석 10개 값운영자 확인 12/13"
+    },
+    {
+      "name": "칼손",
+      "priceText": "1개당 450~600강방",
+      "low": 450.0,
+      "high": 600.0,
+      "value": 525.0,
+      "openEnded": false,
+      "popularity": 5,
+      "note": "12/13 갱신운영자 확인 12/13"
+    },
+    {
+      "name": "메모리 코어",
+      "priceText": "1개당 20~22강방",
+      "low": 20.0,
+      "high": 22.0,
+      "value": 21.0,
+      "openEnded": false,
+      "popularity": 5,
+      "note": "12/13 갱신운영자 확인 12/13"
+    },
+    {
+      "name": "공상",
+      "priceText": "1개당 1500~2000강방",
+      "low": 1500.0,
+      "high": 2000.0,
+      "value": 1750.0,
+      "openEnded": false,
+      "popularity": 5,
+      "note": "12/13 갱신운영자 확인 12/13"
+    },
+    {
+      "name": "망기설",
+      "priceText": "1개당 2000~2500강방",
+      "low": 2000.0,
+      "high": 2500.0,
+      "value": 2250.0,
+      "openEnded": false,
+      "popularity": 5,
+      "note": "12/13 갱신운영자 확인 12/13"
+    },
+    {
+      "name": "사심",
+      "priceText": "1개당 3000~3500강방",
+      "low": 3000.0,
+      "high": 3500.0,
+      "value": 3250.0,
+      "openEnded": false,
+      "popularity": 5,
+      "note": "12/13 갱신운영자 확인 12/13"
+    },
+    {
+      "name": "어둠",
+      "priceText": "3~5개당 1강방",
+      "low": 0.3333333333333333,
+      "high": 0.3333333333333333,
+      "value": 0.3333333333333333,
+      "openEnded": false,
+      "popularity": 5,
+      "note": "12/20 갱신사용자 수정 12/20"
+    },
+    {
+      "name": "기억결정",
+      "priceText": "1개당 200~300강방",
+      "low": 200.0,
+      "high": 300.0,
+      "value": 250.0,
+      "openEnded": false,
+      "popularity": 5,
+      "note": "12/13 갱신운영자 확인 12/13"
+    },
+    {
+      "name": "심해의 파편",
+      "priceText": "2개당 1강방",
+      "low": 0.5,
+      "high": 0.5,
+      "value": 0.5,
+      "openEnded": false,
+      "popularity": 5,
+      "note": "12/25 갱신 · 아틀에서 뜨는거,오빌 만들때 씀사용자 수정 12/25"
+    },
+    {
+      "name": "정적의 조각",
+      "priceText": "1개당 1강방",
+      "low": 1.0,
+      "high": 1.0,
+      "value": 1.0,
+      "openEnded": false,
+      "popularity": 5,
+      "note": "12/13 갱신운영자 확인 12/13"
+    },
+    {
+      "name": "심해결정",
+      "priceText": "1개당 20강방",
+      "low": 20.0,
+      "high": 20.0,
+      "value": 20.0,
+      "openEnded": false,
+      "popularity": 5,
+      "note": "12/13 갱신운영자 확인 12/13"
+    },
+    {
+      "name": "망각의 핵",
+      "priceText": "1개당 4000~5000강방",
+      "low": 4000.0,
+      "high": 5000.0,
+      "value": 4500.0,
+      "openEnded": false,
+      "popularity": 5,
+      "note": "12/13 갱신운영자 확인 12/13"
+    },
+    {
+      "name": "용석",
+      "priceText": "1개당 180~200강방",
+      "low": 180.0,
+      "high": 200.0,
+      "value": 190.0,
+      "openEnded": false,
+      "popularity": 5,
+      "note": "12/13 갱신운영자 확인 12/13"
+    },
+    {
+      "name": "용파",
+      "priceText": "1개당 2~3강방",
+      "low": 2.0,
+      "high": 3.0,
+      "value": 2.5,
+      "openEnded": false,
+      "popularity": 5,
+      "note": "12/13 갱신운영자 확인 12/13"
+    },
+    {
+      "name": "고목",
+      "priceText": "1개당 2100강방",
+      "low": 2100.0,
+      "high": 2100.0,
+      "value": 2100.0,
+      "openEnded": false,
+      "popularity": 5,
+      "note": "12/13 갱신운영자 확인 12/13"
+    },
+    {
+      "name": "용린",
+      "priceText": "1개당 20강방",
+      "low": 20.0,
+      "high": 20.0,
+      "value": 20.0,
+      "openEnded": false,
+      "popularity": 5,
+      "note": "12/13 갱신운영자 확인 12/13"
+    },
+    {
+      "name": "망각의 보석",
+      "priceText": "1개당 350~400강방",
+      "low": 350.0,
+      "high": 400.0,
+      "value": 375.0,
+      "openEnded": false,
+      "popularity": 5,
+      "note": "12/13 갱신운영자 확인 12/13"
+    },
+    {
+      "name": "고목파",
+      "priceText": "1개당 200강방",
+      "low": 200.0,
+      "high": 200.0,
+      "value": 200.0,
+      "openEnded": false,
+      "popularity": 5,
+      "note": "12/13 갱신운영자 확인 12/13"
+    },
+    {
+      "name": "빛나는 마나원석",
+      "priceText": "1개당 180~200강방",
+      "low": 180.0,
+      "high": 200.0,
+      "value": 190.0,
+      "openEnded": false,
+      "popularity": 5,
+      "note": "12/13 갱신운영자 확인 12/13"
+    },
+    {
+      "name": "망핵",
+      "priceText": "1개당 4000~4500강방",
+      "low": 4000.0,
+      "high": 4500.0,
+      "value": 4250.0,
+      "openEnded": false,
+      "popularity": 5,
+      "note": "12/13 갱신운영자 확인 12/13"
+    },
+    {
+      "name": "흑요석",
+      "priceText": "1개당 3700~3800강방",
+      "low": 3700.0,
+      "high": 3800.0,
+      "value": 3750.0,
+      "openEnded": false,
+      "popularity": 5,
+      "note": "12/13 갱신운영자 확인 12/13"
+    },
+    {
+      "name": "고블린의 목걸이 파편",
+      "priceText": "1개당 500~600강방",
+      "low": 500.0,
+      "high": 600.0,
+      "value": 550.0,
+      "openEnded": false,
+      "popularity": 1,
+      "note": "12/26 갱신사용자 수정 12/26"
+    },
+    {
+      "name": "순수한 마나석",
+      "priceText": "1개당 1.5~2강방",
+      "low": 1.5,
+      "high": 2.0,
+      "value": 1.75,
+      "openEnded": false,
+      "popularity": 1,
+      "note": "12/26 갱신 · 없음사용자 수정 12/26"
+    },
+    {
+      "name": "품질 리롤권",
+      "priceText": "1개당 5000강방",
+      "low": 5000.0,
+      "high": 5000.0,
+      "value": 5000.0,
+      "openEnded": false,
+      "popularity": 9,
+      "note": "12/13 갱신운영자 확인 12/13"
+    },
+    {
+      "name": "품질 상향권",
+      "priceText": "1개당 10000강방+",
+      "low": 10000.0,
+      "high": 10000.0,
+      "value": 10000.0,
+      "openEnded": true,
+      "popularity": 9,
+      "note": "12/13 갱신운영자 확인 12/13"
+    },
+    {
+      "name": "칼드라크 상자",
+      "priceText": "1개당 205~240강방",
+      "low": 205.0,
+      "high": 240.0,
+      "value": 222.5,
+      "openEnded": false,
+      "popularity": 7,
+      "note": "12/13 갱신운영자 확인 12/13"
+    },
+    {
+      "name": "파수일기",
+      "priceText": "1개당 100강방",
+      "low": 100.0,
+      "high": 100.0,
+      "value": 100.0,
+      "openEnded": false,
+      "popularity": 7,
+      "note": "9/26 기준 (미갱신) · 최대값운영자 확인 9/26"
+    },
+    {
+      "name": "선사일기",
+      "priceText": "1개당 50~100강방",
+      "low": 50.0,
+      "high": 100.0,
+      "value": 75.0,
+      "openEnded": false,
+      "popularity": 7,
+      "note": "10/1 기준 (미갱신) · 최대값사용자 수정 10/1"
+    },
+    {
+      "name": "겨울 레이드 티켓",
+      "priceText": "1개당 50강방",
+      "low": 50.0,
+      "high": 50.0,
+      "value": 50.0,
+      "openEnded": false,
+      "popularity": 6,
+      "note": "12/11 갱신사용자 수정 12/11"
+    },
+    {
+      "name": "용암 레이드 티켓",
+      "priceText": "1개당 4~5강방",
+      "low": 4.0,
+      "high": 5.0,
+      "value": 4.5,
+      "openEnded": false,
+      "popularity": 5,
+      "note": "12/11 갱신사용자 수정 12/11"
+    },
+    {
+      "name": "심연의 파동 키트",
+      "priceText": "1개당 4000~4500강방",
+      "low": 4000.0,
+      "high": 4500.0,
+      "value": 4250.0,
+      "openEnded": false,
+      "popularity": 1,
+      "note": "12/13 갱신운영자 확인 12/13"
+    },
+    {
+      "name": "수장일기",
+      "priceText": "1개당 50~100강방",
+      "low": 50.0,
+      "high": 100.0,
+      "value": 75.0,
+      "openEnded": false,
+      "popularity": 5,
+      "note": "12/13 갱신운영자 확인 12/13"
+    },
+    {
+      "name": "심끝키트",
+      "priceText": "1개당 15000강방+",
+      "low": 15000.0,
+      "high": 15000.0,
+      "value": 15000.0,
+      "openEnded": true,
+      "popularity": 5,
+      "note": "12/13 갱신운영자 확인 12/13"
+    },
+    {
+      "name": "망집키트",
+      "priceText": "1개당 115000~127000강방",
+      "low": 115000.0,
+      "high": 127000.0,
+      "value": 121000.0,
+      "openEnded": false,
+      "popularity": 5,
+      "note": "12/13 갱신운영자 확인 12/13"
+    },
+    {
+      "name": "빙관키트",
+      "priceText": "1개당 4000~8000강방",
+      "low": 4000.0,
+      "high": 8000.0,
+      "value": 6000.0,
+      "openEnded": false,
+      "popularity": 5,
+      "note": "12/13 갱신운영자 확인 12/13"
+    },
+    {
+      "name": "고낚키트",
+      "priceText": "1개당 1000~1200강방",
+      "low": 1000.0,
+      "high": 1200.0,
+      "value": 1100.0,
+      "openEnded": false,
+      "popularity": 5,
+      "note": "12/13 갱신운영자 확인 12/13"
+    },
+    {
+      "name": "맹습키트",
+      "priceText": "1개당 5000~6000강방",
+      "low": 5000.0,
+      "high": 6000.0,
+      "value": 5500.0,
+      "openEnded": false,
+      "popularity": 5,
+      "note": "12/13 갱신운영자 확인 12/13"
+    },
+    {
+      "name": "바심",
+      "priceText": "1개당 25000~30000강방",
+      "low": 25000.0,
+      "high": 30000.0,
+      "value": 27500.0,
+      "openEnded": false,
+      "popularity": 5,
+      "note": "12/13 갱신운영자 확인 12/13"
+    },
+    {
+      "name": "텔포클",
+      "priceText": "1개당 7000강방+",
+      "low": 7000.0,
+      "high": 7000.0,
+      "value": 7000.0,
+      "openEnded": true,
+      "popularity": 5,
+      "note": "12/13 갱신운영자 확인 12/13"
+    },
+    {
+      "name": "천신키트",
+      "priceText": "1개당 95000강방",
+      "low": 95000.0,
+      "high": 95000.0,
+      "value": 95000.0,
+      "openEnded": false,
+      "popularity": 5,
+      "note": "12/13 갱신운영자 확인 12/13"
+    },
+    {
+      "name": "밤낫 세트",
+      "priceText": "1개당 58000~60000강방",
+      "low": 58000.0,
+      "high": 60000.0,
+      "value": 59000.0,
+      "openEnded": false,
+      "popularity": 10,
+      "note": "12/13 갱신 · 평균운영자 확인 12/13"
+    },
+    {
+      "name": "유물 추가 장착",
+      "priceText": "1개당 15000강방+",
+      "low": 15000.0,
+      "high": 15000.0,
+      "value": 15000.0,
+      "openEnded": true,
+      "popularity": 9,
+      "note": "12/13 갱신운영자 확인 12/13"
+    },
+    {
+      "name": "알플증",
+      "priceText": "1개당 10000강방",
+      "low": 10000.0,
+      "high": 10000.0,
+      "value": 10000.0,
+      "openEnded": false,
+      "popularity": 10,
+      "note": "12/13 갱신 · 판매자·구매자 없음운영자 확인 12/13"
+    },
+    {
+      "name": "VIP 겜패스",
+      "priceText": "1개당 2500~3000강방",
+      "low": 2500.0,
+      "high": 3000.0,
+      "value": 2750.0,
+      "openEnded": false,
+      "popularity": 6,
+      "note": "12/13 갱신운영자 확인 12/13"
+    },
+    {
+      "name": "2배 드롭 겜패스",
+      "priceText": "1개당 6000~7000강방",
+      "low": 6000.0,
+      "high": 7000.0,
+      "value": 6500.0,
+      "openEnded": false,
+      "popularity": 8,
+      "note": "12/13 갱신 · 바물의 야르운영자 확인 12/13"
+    },
+    {
+      "name": "황망",
+      "priceText": "1개당 900강방",
+      "low": 900.0,
+      "high": 900.0,
+      "value": 900.0,
+      "openEnded": false,
+      "popularity": 7,
+      "note": "12/11 갱신사용자 수정 12/11"
+    },
+    {
+      "name": "제작시간 단축",
+      "priceText": "1개당 1500~2000강방",
+      "low": 1500.0,
+      "high": 2000.0,
+      "value": 1750.0,
+      "openEnded": false,
+      "popularity": 5,
+      "note": "12/13 갱신 · 거래 적음운영자 확인 12/13"
+    },
+    {
+      "name": "월보소환",
+      "priceText": "1개당 600~700강방",
+      "low": 600.0,
+      "high": 700.0,
+      "value": 650.0,
+      "openEnded": false,
+      "popularity": 5,
+      "note": "12/13 갱신 · 한 판당운영자 확인 12/13"
+    },
+    {
+      "name": "스킨 프리 체인지",
+      "priceText": "1개당 1000~2000강방",
+      "low": 1000.0,
+      "high": 2000.0,
+      "value": 1500.0,
+      "openEnded": false,
+      "popularity": 5,
+      "note": "12/13 갱신운영자 확인 12/13"
+    },
+    {
+      "name": "황금 망각의 스튜",
+      "priceText": "1개당 1500강방",
+      "low": 1500.0,
+      "high": 1500.0,
+      "value": 1500.0,
+      "openEnded": false,
+      "popularity": 1,
+      "note": "12/25 갱신 · 전:700강반사용자 수정 12/25"
+    }
+  ]
+}

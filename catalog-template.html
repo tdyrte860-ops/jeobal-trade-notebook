@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>제없알 획득 도감</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f2f0e6;color:#25392e;font:15px/1.55 system-ui,sans-serif}
+main{max-width:1080px;margin:auto;padding:24px 16px 48px}header{background:#264638;color:#fff9e9;padding:26px;border-radius:14px}
+header h1{margin:5px 0;font-size:clamp(25px,5vw,40px)}header p{margin:4px 0;color:#e2e9d7}
+a{color:#286349}header a{color:#e2e9d7}.tools{display:flex;flex-wrap:wrap;gap:10px;margin:20px 0;align-items:end}
+label{display:grid;gap:4px;font-weight:600;font-size:13px}input,select,button{font:inherit;border:1px solid #bec9b5;border-radius:7px;padding:9px;background:#fffdf6;color:#25392e}
+input{min-width:130px}button{cursor:pointer}button:hover,summary:hover{background:#e8eddd}
+.note{font-size:13px;color:#586858}.group{margin:24px 0}.group h2{font-size:19px;border-bottom:1px solid #c8d0be;padding-bottom:6px}
+.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(270px,100%),1fr));gap:10px}
+details{border:1px solid #ccd3c0;background:#fffdf5;border-radius:9px;padding:12px;overflow-wrap:anywhere}
+summary{cursor:pointer;font-weight:700;list-style-position:inside}.tag{display:inline-block;background:#e4ead9;color:#415c3c;font-size:12px;border-radius:5px;padding:2px 6px;margin:4px 4px 0 0}
+details p,details li{font-size:13px;margin:5px 0;color:#485b4b}details ul{padding-left:20px}footer{border-top:1px solid #c8d0be;margin-top:26px;padding-top:12px;font-size:13px}
+</style>
+</head>
+<body><main>
+<header><a href="./">← 거래 수첩</a><p>UNTITLED RPG · COLLECTION</p><h1>획득 도감</h1><p>검과 아이템을 종류별로 살펴보고 획득 지역 순서로 정렬합니다.</p></header>
+<div class="tools">
+<label>검색<input id="query" type="search" placeholder="이름 또는 몬스터"></label>
+<label>분류<select id="category"><option value="">전체</option></select></label>
+<label>무기 종류<select id="type"><option value="">전체</option></select></label>
+<label>정렬<select id="order"><option value="level">획득 지역 레벨순</option><option value="name">이름순</option></select></label>
+</div>
+<p class="note">지역 레벨은 사냥터의 권장 범위 시작값입니다. 실제 획득 가능 레벨과 다를 수 있습니다. 제작품은 모든 재료의 지역이 확인된 경우에만 추정 순서를 표시합니다. 정보가 없는 항목은 마지막에 모았습니다.</p>
+<p id="count" class="note" aria-live="polite"></p><div id="results"></div>
+<footer>비공식 팬 도감 · 자료 <a href="https://weve.wiki/w/제목 없는 RPG 게임/사냥터 목록">위브위키 사냥터 목록</a> · 존 제작</footer>
+</main>
+<script>
+const data = /* CATALOG_DATA */;
+const $ = id => document.getElementById(id);
+function node(tag,txt,cls){const n=document.createElement(tag);if(txt!=null)n.textContent=txt;if(cls)n.className=cls;return n}
+function options(id,values){for(const v of [...new Set(values.filter(Boolean))].sort((a,b)=>a.localeCompare(b,"ko"))){const o=node("option",v);o.value=v;$(id).append(o)}}
+options("category",data.map(x=>x.category));options("type",["검 계열",...data.filter(x=>x.category==="무기").map(x=>x.type)]);
+function render(){
+ const q=$("query").value.trim().toLowerCase(), c=$("category").value,t=$("type").value;
+ $("type").disabled=!!c&&c!=="무기"; if($("type").disabled)$("type").value="";
+ const type=$("type").value;
+ const list=data.filter(x=>(!c||x.category===c)&&(!type||(x.category==="무기"&&(type==="검 계열"?["검","대검","단검"].includes(x.type):x.type===type)))&&(!q||[x.name,...x.drops.map(d=>d.mob)].join(" ").toLowerCase().includes(q)));
+ const byLevel=$("order").value==="level";
+ list.sort((a,b)=>(byLevel?((a.level??Infinity)-(b.level??Infinity)||0):0)||a.name.localeCompare(b.name,"ko"));
+ $("count").textContent=list.length+"개 항목";const out=$("results");out.replaceChildren();
+ let group=null,grid=null,last=null;
+ for(const x of list){
+  const label=byLevel?(x.level==null?"지역 순서 미확인":x.level===0?"기초 단계":x.level+"레벨 지역부터"):"이름순";
+  if(label!==last){group=node("section",null,"group");group.append(node("h2",label));grid=node("div",null,"cards");group.append(grid);out.append(group);last=label}
+  const card=node("details"),sum=node("summary",x.name);card.append(sum,node("span",x.category+(x.type?" · "+x.type:""),"tag"));
+  if(x.world)card.append(node("span",x.world,"tag"));
+  if(x.basis)card.append(node("p",x.basis));
+  for(const d of x.drops){const area=(d.areas||[]).map(a=>a.name||a.area).filter(Boolean).join(", ");card.append(node("p",d.mob+(d.chance?" · "+d.chance:"")+(area?" · "+area:" · 지역 미확인")))}
+  if(x.recipe.length){card.append(node("p","제작 재료"));const ul=node("ul");for(const r of x.recipe)ul.append(node("li",r.name+" · "+r.qty));card.append(ul)}
+  if(!x.drops.length&&!x.recipe.length)card.append(node("p","획득 조건 미확인"));
+  if(x.source){const a=node("a","위키 문서 ↗");a.href=x.source;a.target="_blank";a.rel="noopener";card.append(a)}
+  grid.append(card)
+ }
+}
+for(const id of ["query","category","type","order"])$(id).addEventListener(id==="query"?"input":"change",render);
+render();
+</script>
+</body></html>
